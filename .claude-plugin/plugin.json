@@ -9,6 +9,7 @@
   "homepage": "https://github.com/Pairwise-Technologies/pairwise-mcp-skills",
   "repository": "https://github.com/Pairwise-Technologies/pairwise-mcp-skills",
   "privacyPolicyUrl": "https://pairwise.ai/privacy",
+  "termsOfServiceUrl": "https://pairwise.ai/tos",
   "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": [
