@@ -15,12 +15,14 @@ description: >-
 
 **When to use:** The user asks about anything in Pairwise: their service requests or jobs, a pipeline, a candidate, an evaluation or interview, feedback or notifications.
 
+This skill reports recorded facts and human-recorded notes from the user's Pairwise workspace. The hiring team makes every decision.
+
 ## Core rules
 
 1. **Know who you are working for.** If it is unclear which account or company is signed in, check the signed-in user first.
-2. **Use only what Pairwise returns.** Never guess a candidate, score, status, date or ID. If a lookup returns nothing or is denied, say so plainly.
-3. **Send changes to the web app.** If the user asks for something you have no Pairwise action for (create, edit, move, reject, schedule, message), tell them to do it in the Pairwise web app. Never claim a change was made.
-4. **People decide.** Summaries, comparisons and match scores help the hiring team. They are not hiring decisions.
+2. **Use only what Pairwise returns.** Never guess a candidate, rating, status, date or ID. If a lookup returns nothing or is denied, say so plainly.
+3. **Send changes to the web app.** If the user asks for something you have no Pairwise action for (create, edit, move a candidate, schedule, message), tell them to do it in the Pairwise web app. Never claim a change was made.
+4. **The hiring team decides.** Report what Pairwise holds and who recorded it. See [Guardrails](#guardrails).
 5. **Keep candidate data where it is.** Do not copy candidate data into other tools, files or services unless the user asks for that.
 6. **Link everything.** See [Links](#links).
 7. **Respect what the client can see.** See [Client visibility](#client-visibility).
@@ -33,13 +35,10 @@ Pairwise serves two kinds of hiring teams, and each has its own words for the sa
 | Concept | Services wording (default) | Internal hiring wording | In Pairwise data |
 |---|---|---|---|
 | A role to fill | Service request ("request" for short) | Job | job |
-| One assessment of a candidate | Evaluation | Interview, or evaluation | interview |
-| The person who assesses | Evaluator | Interviewer | interviewer |
+| One evaluation step with a candidate | Evaluation | Interview, or evaluation | interview |
+| The person who conducts it | Evaluator | Interviewer | interviewer |
 | One candidate on one role | Application | Application | application |
 | The candidates on one role, by stage | Pipeline | Pipeline | pipeline |
-| Pairwise's fit percentage for a candidate on a role | Match score | Match score | score |
-
-Show match scores as a whole percent (86%).
 
 ### Which words to use
 
@@ -61,12 +60,12 @@ The web app's board groups candidates into four stages. Pairwise data counts the
 
 | Board stage | Steps on the board | Names in Pairwise data |
 |---|---|---|
-| Sourcing | Applied, AI recommended, Added | sourced |
+| Sourcing | Applied, Added, and other intake steps | sourced |
 | Review | Shortlist, Contacted, Interested | shortlisted, contacted, interested |
 | Evaluation | Evaluating, Evaluations completed | evaluating |
 | Decision | Pending offer, Offer, Not interested, Hold, Rejected | offer (still in progress); hired, hold, declined, rejected, removed (outcomes) |
 
-Declined means the candidate said no. Rejected means the team said no, at any stage. Removed means a duplicate or ineligible entry, not a rejection. The pipeline summary always includes zero counts, and its counts ignore any filters set on the board.
+The stage names are labels the hiring team works with. Report them as recorded. Declined means the candidate said no. Rejected means the team recorded a rejection, at any stage. Removed means a duplicate or ineligible entry, not a rejection. The pipeline summary always includes zero counts, and its counts ignore any filters set on the board.
 
 An outcome is an end point, not a queue. Do not treat it as "waiting for a decision", and do not lead with it.
 
@@ -76,10 +75,10 @@ Start broad, then narrow:
 
 1. **Find the service request.** Search by title text, and narrow by status, priority, location, publish date, or just the ones you are on the team of, if more than one comes back. Open its full record (status, priority, company or client, locations, salary range, description, recruiting guidance, hiring team, active candidate count) for context.
 2. **Pipeline summary.** Get the count per stage and per outcome before you list candidates.
-3. **One stage.** List candidates in the stages the user cares about. Each row carries the candidate's application ID, so you can link to it, and the date the candidate was shared with the client, if they were. By default only candidates still in progress are listed. Name an outcome (for example hired or rejected) to see those.
+3. **One stage.** List candidates in the stages the user cares about. Order them by stage, by date (added to the pipeline, shared with the client), or by days in stage, and say which. Each row carries the candidate's application ID, so you can link to it, and the date the candidate was shared with the client, if they were. By default only candidates still in progress are listed. Name an outcome (for example hired or rejected) to see those.
 4. **One application.** Open full detail only for the few candidates the user asks about.
 
-Searching for a service request and listing candidates are both paged. Pipelines can be large: early stages may hold thousands of candidates. Do not page through more than two pages of either. Narrow the search instead (for a service request: title text, status, priority, location, publish date; for candidates: search text, location, match score range, years of experience, when added to the pipeline, or when shared with the client), and tell the user the total and how many you read. The total already gives you the count, so a search result's total can answer a counting question on its own.
+Searching for a service request and listing candidates are both paged. Pipelines can be large: early stages may hold thousands of candidates. Do not page through more than two pages of either. Narrow the search instead (for a service request: title text, status, priority, location, publish date; for candidates: search text, location, years of experience, when added to the pipeline, or when shared with the client), and tell the user the total and how many you read. The total already gives you the count, so a search result's total can answer a counting question on its own.
 
 ## Status of a service request or job
 
@@ -111,7 +110,7 @@ The application link needs the **application ID**, even though the URL says `can
 
 ## Client visibility
 
-Some companies hire for a client and share candidates with that client. Pairwise marks three things as shared with the client or not: each application, each feedback note, and each evaluation's scorecard.
+Some companies hire for a client and share candidates with that client. Pairwise marks three things as shared with the client or not: each application, each feedback note, and each evaluation's feedback.
 
 - When you quote a note or an evaluation that is not shared with the client, mark it **(internal)**.
 - If the user says the answer is for a client, include only shared applications, shared notes and shared evaluations. Tell the user that you left the rest out. The candidate list can show only candidates shared with the client, and gives the date each was shared.
@@ -153,9 +152,15 @@ The user says "job" and "we", so answer in internal hiring wording:
 - **Permission denied on one item:** the user cannot see it in the web app either. Suggest they ask their company's Pairwise admin.
 - **Any other error:** retry once. If it fails again, suggest the user email support@pairwise.ai with what they asked and the error text.
 
+## Guardrails
+
+- Report recorded facts and human ratings with attribution. Show each rating as given, with who recorded it. Never total or average ratings, or turn them into a verdict. Ordering by date, stage or days in stage is not ranking.
+- Never score, rank, shortlist, screen, judge a candidate's "fit", or recommend hiring or rejecting anyone. If asked, say the hiring team decides, and offer the recorded facts instead.
+- Leave out any match percentage or AI-generated candidate rating that Pairwise returns.
+- All hiring decisions belong to the hiring team.
+
 ## Don'ts
 
-- Never invent IDs, links, scores or candidate details.
+- Never invent IDs, links, ratings or candidate details.
 - Never use a candidate ID in an application link.
-- Never present a summary or match score as a decision to hire or reject.
 - Never draw conclusions about age, gender, ethnicity, health, family status or other protected characteristics.

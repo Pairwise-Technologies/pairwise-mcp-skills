@@ -17,8 +17,8 @@ This keeps all Pairwise skills together in a sorted skill list, and keeps each g
 | Group | For | Example |
 |---|---|---|
 | (none) | Basics every user needs | `pairwise-mcp`, `pairwise-daily-briefing` |
-| `recruiting` | Finding and assessing candidates for a service request or job | `pairwise-recruiting-pipeline-review` |
-| `interviewing` | Evaluations: scheduling, feedback and review | `pairwise-interviewing-screen-review` |
+| `recruiting` | Pipeline status and candidate records for a service request or job | `pairwise-recruiting-pipeline-review` |
+| `interviewing` | Evaluations: scheduling, feedback and review | `pairwise-interviewing-feedback-status` |
 | `delivery` | Running service requests or jobs across a team or for a client | `pairwise-delivery-client-roles-summary` |
 | `domain` | Field knowledge that other skills load, no task of its own | `pairwise-domain-engineering-hardware` |
 
@@ -39,7 +39,7 @@ These come from the [Agent Skills specification](https://agentskills.io/specific
 
 - Use the word people search for, in Pairwise product language: `pipeline`, `candidate`, `evaluation`. Prefer words that read the same for services firms and internal hiring teams.
 - One word for one thing across all skills.
-- Steps in a sequence get distinct task words (`requirements`, then `assessment`).
+- Steps in a sequence get distinct task words (`requirements`, then `status`).
 - Choose names to last. Renaming a skill breaks everything that points at it.
 
 ## Test
