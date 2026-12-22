@@ -18,9 +18,11 @@ Once connected, your assistant sees the same service requests (or jobs), candida
 
 - "What needs my attention in Pairwise today?"
 - "How is the Data Engineer request going?"
-- "Who is in evaluation for that request? Summarize the two strongest candidates."
+- "Who is in evaluation for that request? Summarize the two candidates in evaluation."
 - "How many people have we interviewed for the Product Designer job?"
 - "Show me new feedback from this week."
+
+The assistant reports what is recorded in Pairwise: stages, dates, evaluations, and notes and ratings that people on your team wrote, with who wrote them. It does not score, rank, shortlist or screen candidates, and it does not recommend hiring or rejecting anyone. Your hiring team makes every decision.
 
 To create or change something, use the Pairwise web app.
 

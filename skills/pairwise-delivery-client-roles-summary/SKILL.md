@@ -16,6 +16,8 @@ description: >-
 
 **When not to use:** A deep look at one service request (use pairwise-recruiting-pipeline-review). A personal "what's new" (use pairwise-daily-briefing).
 
+This skill reports recorded facts about roles. It does not assess candidates. The hiring team makes every decision.
+
 Follow the **pairwise-mcp** skill for wording, links and client visibility.
 
 ## Inputs
@@ -34,7 +36,7 @@ Follow the **pairwise-mcp** skill for wording, links and client visibility.
 
 Each is one short lookup per service request. Never open every candidate to find share dates.
 
-**Service requests with no client** have nobody to share with. For those, measure recruiting activity instead: count the candidates **added in the window** who are now shortlisted, contacted, interested or evaluating. List those four stages together with the added-to-pipeline date set to the window, and read the total. Do not count Sourcing: Pairwise adds recommended candidates there on its own, so new Sourcing candidates do not mean the team worked the role. Label this column "New in review or evaluation (last 14 days)", and never mix it with the shared measure in one column.
+**Service requests with no client** have nobody to share with. For those, measure recruiting activity instead: count the candidates **added in the window** who are now shortlisted, contacted, interested or evaluating. List those four stages together with the added-to-pipeline date set to the window, and read the total. Do not count Sourcing: Pairwise adds candidates there on its own, so new Sourcing candidates do not mean the team worked the role. Label this column "New in review or evaluation (last 14 days)", and never mix it with the shared measure in one column.
 
 ## Procedure
 
@@ -103,12 +105,18 @@ User: "How are we doing on Northwind's roles?"
 ## Failure modes
 
 - **Opening every candidate to find share dates.** Too slow. The candidate list gives share dates; one sorted lookup per service request is enough.
-- **Listing only candidates in progress.** A shared candidate may since have been hired or rejected. Include every stage and outcome when you look for share dates.
+- **Listing only candidates in progress.** A shared candidate may since have reached an outcome. Include every stage and outcome when you look for share dates.
 - **Counting Sourcing as activity** (no-client roles). It fills on its own. Count shortlisted, contacted, interested and evaluating only.
 - **Added date is not move date** (no-client roles). A candidate added a month ago and contacted today does not count in the window. Say so if the user questions a quiet role.
 - **Client names differ** ("Northwind", "Northwind Inc."). Group names that clearly match, and ask when unsure.
 - **Partial list.** If the list of service requests may be cut short, say how many you covered.
 - **Old results.** Look everything up again on each run. Never reuse roles, dates or counts from an earlier answer.
+
+## Guardrails
+
+- Report recorded facts and human ratings with attribution. Show each rating as given, with who recorded it. Never total or average ratings, or turn them into a verdict. Ordering by date, stage or days in stage is not ranking.
+- Never score, rank, shortlist, screen, judge a candidate's "fit", or recommend hiring or rejecting anyone. If asked, say the hiring team decides, and offer the recorded facts instead.
+- All hiring decisions belong to the hiring team.
 
 ## Don'ts
 

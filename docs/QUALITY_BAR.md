@@ -2,7 +2,7 @@
 
 A skill in this repo helps an AI assistant work with Pairwise for a Pairwise user. Someone who has never seen the skill should be able to follow it from the file alone: when to use it, what to gather, what steps to take, and what a good answer looks like.
 
-Skills **assist** hiring teams. They do not hire, reject or decide for anyone. Any comparison or summary is a draft for a person to review.
+Skills **report** what is recorded in the user's Pairwise workspace: facts, and notes and ratings that people recorded. They do not score, rank, shortlist or screen candidates, and they do not recommend hiring or rejecting anyone. The hiring team makes every decision.
 
 ## Completeness checklist
 
@@ -15,6 +15,7 @@ Skills **assist** hiring teams. They do not hire, reject or decide for anyone. A
 | Output | What a good answer looks like, with links to the Pairwise pages it mentions |
 | Worked synthetic example | One short example with fake names and placeholder IDs |
 | Failure modes | What usually goes wrong, and what to do instead |
+| Guardrails | The guardrail text below, word for word |
 | Don'ts | Hard bans |
 
 Target length: roughly 40-100 lines.
@@ -24,9 +25,24 @@ Target length: roughly 40-100 lines.
 - User-facing only. Follow "What may go in this repo" in [CONTRIBUTING.md](../CONTRIBUTING.md#what-may-go-in-this-repo).
 - No tool names, tool counts or parameters.
 - Synthetic examples only. No real people, companies, IDs or links that contain real IDs.
-- Use only what Pairwise returns. Never guess a candidate, score, status or ID.
+- Use only what Pairwise returns. Never guess a candidate, rating, status or ID.
 - To change something, the user goes to the Pairwise web app. A skill never claims a change was made.
 - No em-dashes.
+- No example prompt or output may ask for or show a candidate score, ranking, shortlist, screening result, "fit" judgment, "best" or "strongest" pick, or hire or reject recommendation.
+- Show each rating as given, with who recorded it. Never total, average or summarize ratings into a verdict.
+- Order candidate lists by stage, date or days in stage, and state the ordering.
+
+## Guardrail text
+
+Every `SKILL.md` includes this section:
+
+```
+## Guardrails
+
+- Report recorded facts and human ratings with attribution. Show each rating as given, with who recorded it. Never total or average ratings, or turn them into a verdict. Ordering by date, stage or days in stage is not ranking.
+- Never score, rank, shortlist, screen, judge a candidate's "fit", or recommend hiring or rejecting anyone. If asked, say the hiring team decides, and offer the recorded facts instead.
+- All hiring decisions belong to the hiring team.
+```
 
 ## Landing bar
 

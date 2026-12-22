@@ -50,18 +50,20 @@ Never add:
 - Known bugs, weaknesses or security issues. Report those privately (see [Security](#security)).
 - Steps for running the server locally, or links to internal docs, tickets or channels.
 - Tool names, tool counts or tool parameters. Skills describe each step by what it does ("get the pipeline summary"), so they keep working when tools change.
+- Anything that scores, ranks, shortlists or screens candidates, judges "fit", picks the "best" or "strongest" candidates, or recommends hiring or rejecting. This includes example prompts. Skills report recorded facts and human-recorded notes and ratings, with who recorded them. Never total or average ratings. Ordering by date, stage or days in stage is fine. The hiring team makes every decision.
 - Real data: candidate names, emails, company names, IDs, or links that contain real IDs. Use synthetic examples and placeholders.
 
 ### Style
 
 - Plain, short sentences. Second person ("you") in the README.
 - Product words: Pairwise customers use two sets of words for the same things. Staffing and professional services firms say **service request** and **evaluation**. Companies hiring for themselves say **job** and **interview**. Both are correct. Write services wording by default, and make skills follow the user's wording (see the vocabulary in `skills/pairwise-mcp/SKILL.md`).
-- Other product words: **match score**, **pipeline**, **stage**. Say "authenticity" for suspected fake profiles.
+- Other product words: **pipeline**, **stage**.
 - No em-dashes. Use commas, periods, colons or hyphens.
 
 ### Changes
 
 - One skill per PR. Check it against `docs/QUALITY_BAR.md` before you open the PR.
+- Every `SKILL.md` carries the guardrail section (see `docs/QUALITY_BAR.md`).
 - Add each new skill to the **Skills** section of `README.md`.
 - Pairwise maintainers review every PR (`.github/CODEOWNERS`).
 - PR descriptions and commit messages are public. Follow [Pull request descriptions](#pull-request-descriptions).

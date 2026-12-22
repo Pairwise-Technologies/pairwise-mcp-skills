@@ -14,6 +14,8 @@ description: >-
 
 **When not to use:** A deep look at one service request (use pairwise-recruiting-pipeline-review).
 
+This skill reports recorded facts and human-recorded notes. It does not assess candidates. The hiring team makes every decision.
+
 Follow the **pairwise-mcp** skill for wording (service request or job, evaluation or interview), links and client visibility. The examples here use services wording.
 
 ## Inputs
@@ -56,7 +58,7 @@ Follow the **pairwise-mcp** skill for wording (service request or job, evaluatio
 - Each service request's row gives a count for every stage, including zeros. Add shortlisted, contacted and interested together for the Review column.
 
 - Link each service request to its pipeline, and each candidate to their application. Notifications about a candidate carry both IDs.
-- Quote feedback in one short line. Do not turn a rating into a number the user did not see.
+- Quote feedback in one short line, as given, with who gave it. Never total or average ratings, and never turn a rating into a number the user did not see.
 - Client feedback may show a reviewer with no real name. Call them "the client".
 - Mark team and leadership feedback **(internal)**, as the pairwise-mcp skill says. If the user wants the briefing for a client, leave it out.
 
@@ -87,6 +89,12 @@ User: "What needs my attention in Pairwise today?"
 - **On-hold service requests** appear only as a count from the search. Look them up by name if the user asks.
 - **No open service requests:** the user may have no open service requests, or no access to any. Say so and suggest they check the web app.
 - **Too much to show:** summarize counts per group and list only the top items.
+
+## Guardrails
+
+- Report recorded facts and human ratings with attribution. Show each rating as given, with who recorded it. Never total or average ratings, or turn them into a verdict. Ordering by date, stage or days in stage is not ranking.
+- Never score, rank, shortlist, screen, judge a candidate's "fit", or recommend hiring or rejecting anyone. If asked, say the hiring team decides, and offer the recorded facts instead.
+- All hiring decisions belong to the hiring team.
 
 ## Don'ts
 
