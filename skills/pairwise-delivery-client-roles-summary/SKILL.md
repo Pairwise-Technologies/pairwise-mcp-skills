@@ -47,7 +47,7 @@ Each is one short lookup per service request. Never open every candidate to find
 3. **Read each kept service request's full record** for its locations. This is one lookup per service request.
 4. **Measure activity** for each kept service request (see above). The count **in evaluation** is on its search row.
 5. **Flag quiet roles:** no profile shared in the window, or none shared at all. For a service request with no client: nothing new in review or evaluation in the window.
-6. **Sort** each table by priority (High, Mid, Low), then by title.
+6. **Sort** each table by priority (Urgent, High, Mid, Low), then by title.
 7. **Write the report** (format below).
 8. **Offer the nudge message** if any role is quiet.
 
