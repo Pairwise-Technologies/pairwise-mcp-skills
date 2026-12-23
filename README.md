@@ -1,5 +1,3 @@
-<img src=".claude-plugin/icon.png" width="48" alt="Pairwise">
-
 # Pairwise MCP skills
 
 Connect your AI assistant to Pairwise, then ask it about your hiring work in plain language.
