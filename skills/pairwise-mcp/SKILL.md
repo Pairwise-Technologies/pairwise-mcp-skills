@@ -92,21 +92,21 @@ Leave out any number that is zero. Do not list stage names for their own sake.
 
 ## Links
 
-When you name a service request, candidate or evaluation, make the name a link to its Pairwise page. Build links only from IDs that Pairwise returned in this conversation. If you do not have the ID, give the name without a link. Do not show raw IDs unless the user asks.
+When you name a service request, candidate or evaluation, make the name a link to its Pairwise page. Use the link that Pairwise returns with the item. If an item comes without one, build it from the link of its service request, using only IDs that Pairwise returned in this conversation. If you have neither, give the name without a link. Do not show raw IDs unless the user asks.
 
 | Page | Link |
 |---|---|
-| Service request pipeline | `https://app.pairwise.ai/portal/jobs/pipeline/{service_request_id}` |
-| A candidate's application on a service request | `https://app.pairwise.ai/portal/jobs/pipeline/{service_request_id}?candidate={application_id}` |
-| An evaluation | `https://app.pairwise.ai/portal/jobs/pipeline/interview/{evaluation_id}` |
-| A candidate's profile | `https://app.pairwise.ai/portal/hiring/{candidate_id}` |
+| Service request pipeline | The link returned with the service request. It ends with the service request ID. |
+| A candidate's application on a service request | The link returned with the candidate in the pipeline list. If you do not have it, take the service request's link and add `?candidate=` and the application ID. |
+| An evaluation | The service request's link, with the service request ID at the end replaced by `interview/` and the evaluation ID. |
+| A candidate's profile | Any returned Pairwise link, with everything after `/portal/` replaced by `hiring/` and the candidate ID. |
 
 Which candidate link to use:
 
 - Talking about a candidate **on one service request** (pipeline, stage, evaluation): link the application.
 - Talking about a candidate **in general**: link the profile.
 
-The application link needs the **application ID**, even though the URL says `candidate=`. A candidate ID in that slot opens the pipeline without the candidate.
+The application link needs the **application ID**, even though the link says `candidate=`. A candidate ID in that slot opens the pipeline without the candidate.
 
 ## Client visibility
 
@@ -118,6 +118,8 @@ Some companies hire for a client and share candidates with that client. Pairwise
 
 ## Worked synthetic example
 
+The names of service requests, candidates and evaluations are links in a real answer. This example shows them as plain text.
+
 User: "How is the Data Engineer request going?"
 
 1. Find the service request titled Data Engineer. One match.
@@ -125,12 +127,12 @@ User: "How is the Data Engineer request going?"
 
 Answer:
 
-> [Data Engineer](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000a) so far:
+> Data Engineer so far:
 >
 > - 1,204 candidates sourced
 > - 21 contacted
 > - 12 interested
-> - 4 in evaluation, including [Jordan Lee](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000a?candidate=00000000-0000-0000-0000-00000000000b)
+> - 4 in evaluation, including Jordan Lee
 > - 41 rejected
 >
 > Want the list of interested candidates?
@@ -143,14 +145,14 @@ User: "How many people have we interviewed for the Product Designer job?"
 
 The user says "job" and "we", so answer in internal hiring wording:
 
-> On the [Product Designer](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000f) job, 6 candidates have finished their interviews and 3 more are interviewing now.
+> On the Product Designer job, 6 candidates have finished their interviews and 3 more are interviewing now.
 
 ## Connection problems
 
 - **No Pairwise data, or asked to sign in again:** the user needs to sign in again. Sessions expire.
-- **"Your account is not eligible for MCP.":** Pairwise MCP is for Pairwise customers with a registered company account. Suggest the user contact support@pairwise.ai.
+- **"Your account is not eligible for MCP.":** Pairwise MCP is for Pairwise customers with a registered company account. Suggest the user contact Pairwise support.
 - **Permission denied on one item:** the user cannot see it in the web app either. Suggest they ask their company's Pairwise admin.
-- **Any other error:** retry once. If it fails again, suggest the user email support@pairwise.ai with what they asked and the error text.
+- **Any other error:** retry once. If it fails again, suggest the user contact Pairwise support with what they asked and the error text.
 
 ## Guardrails
 
@@ -163,4 +165,5 @@ The user says "job" and "we", so answer in internal hiring wording:
 
 - Never invent IDs, links, ratings or candidate details.
 - Never use a candidate ID in an application link.
+- Never write a Pairwise link from memory. Start from one that Pairwise returned.
 - Never draw conclusions about age, gender, ethnicity, health, family status or other protected characteristics.

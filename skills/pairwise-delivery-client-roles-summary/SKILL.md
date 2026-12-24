@@ -85,6 +85,8 @@ Please share new profiles as soon as you have them. Thank you!
 
 ## Worked synthetic example
 
+The names of service requests, candidates and evaluations are links in a real answer. This example shows them as plain text.
+
 User: "How are we doing on Northwind's roles?"
 
 > ## Northwind: open service requests, as of Oct 23
@@ -93,12 +95,12 @@ User: "How are we doing on Northwind's roles?"
 >
 > | Service request | Priority | Location | Last profile shared | Shared (last 14 days) | In evaluation |
 > |---|---|---|---|---|---|
-> | [Data Engineer](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000a) | High | Seattle, WA | Sep 30 | **0** | 1 |
-> | [Account Executive](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000c) | High | Austin, TX +1 | Oct 22 | 5 | 3 |
-> | [Product Designer](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000f) | Mid | Remote | Oct 17 | 2 | 0 |
+> | Data Engineer | High | Seattle, WA | Sep 30 | **0** | 1 |
+> | Account Executive | High | Austin, TX +1 | Oct 22 | 5 | 3 |
+> | Product Designer | Mid | Remote | Oct 17 | 2 | 0 |
 >
 > **Needs attention**
-> - [Data Engineer](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000a) (High, Seattle, WA): no profile shared since Sep 30.
+> - Data Engineer (High, Seattle, WA): no profile shared since Sep 30.
 >
 > Want a nudge message for the recruiting team?
 

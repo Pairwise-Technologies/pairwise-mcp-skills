@@ -24,6 +24,7 @@ Target length: roughly 40-100 lines.
 
 - User-facing only. Follow "What may go in this repo" in [CONTRIBUTING.md](../CONTRIBUTING.md#what-may-go-in-this-repo).
 - No tool names, tool counts or parameters.
+- No web addresses. Use the link that Pairwise returns, as the pairwise-mcp skill says.
 - Synthetic examples only. No real people, companies, IDs or links that contain real IDs.
 - Use only what Pairwise returns. Never guess a candidate, rating, status or ID.
 - To change something, the user goes to the Pairwise web app. A skill never claims a change was made.

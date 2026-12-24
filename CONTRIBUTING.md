@@ -4,7 +4,7 @@ Thanks for helping. Anyone can open an issue or a pull request. Pairwise maintai
 
 ## Good contributions
 
-- Fixes to the README or the docs.
+- Fixes to the front page or the docs.
 - Improvements to a skill, or a new skill, checked against [docs/QUALITY_BAR.md](docs/QUALITY_BAR.md).
 
 ## How to contribute
@@ -47,7 +47,8 @@ Never add:
 
 - How the server works inside: sign-in, permission rules, limits, hosting or infrastructure.
 - Known bugs, weaknesses or security issues. Report those privately (see [Security](#security)).
-- Connection steps for each assistant. They live on [pairwise.ai/mcp](https://pairwise.ai/mcp), so the README only links there.
+- Connection steps for each assistant. They live on the MCP page of the Pairwise website, and the front page of this repo links there.
+- Web addresses in skills, docs or other text. The front page holds the few we need. Skills use the links that Pairwise returns.
 - Steps for running the server locally, or links to internal docs, tickets or channels.
 - Tool names, tool counts or tool parameters. Skills describe each step by what it does ("get the pipeline summary"), so they keep working when tools change.
 - Anything that scores, ranks, shortlists or screens candidates, judges "fit", picks the "best" or "strongest" candidates, or recommends hiring or rejecting. This includes example prompts. Skills report recorded facts and human-recorded notes and ratings, with who recorded them. Never total or average ratings. Ordering by date, stage or days in stage is fine. The hiring team makes every decision.
@@ -55,7 +56,7 @@ Never add:
 
 ### Style
 
-- Plain, short sentences. Second person ("you") in the README.
+- Plain, short sentences. Second person ("you") on the front page.
 - Product words: Pairwise customers use two sets of words for the same things. Staffing and professional services firms say **service request** and **evaluation**. Companies hiring for themselves say **job** and **interview**. Both are correct. Write services wording by default, and make skills follow the user's wording (see the vocabulary in `skills/pairwise-mcp/SKILL.md`).
 - Other product words: **pipeline**, **stage**.
 - No em-dashes. Use commas, periods, colons or hyphens.
@@ -64,7 +65,7 @@ Never add:
 
 - One skill per PR. Check it against `docs/QUALITY_BAR.md` before you open the PR.
 - Every `SKILL.md` carries the guardrail section (see `docs/QUALITY_BAR.md`).
-- Add each new skill to the **Skills** section of `README.md`.
+- Add each new skill to the **Skills** section of the front page.
 - Pairwise maintainers review every PR.
 - PR descriptions and commit messages are public. Follow [Pull request descriptions](#pull-request-descriptions).
 
@@ -75,7 +76,7 @@ Everything in this repo is public, including pull request descriptions and commi
 - **Summary:** what the change does, in 1-2 sentences.
 - **What changed:** the files or sections changed.
 - **Why:** the reasons for the main choices, in product terms.
-- **How to check:** steps any reader can repeat, for example running the plugin validator or asking one of the README's example questions.
+- **How to check:** steps any reader can repeat, for example running the plugin validator or asking one of the example questions on the front page.
 
 Leave out anything a reader outside Pairwise cannot check or should not see: account details, real counts or names from Pairwise data, internal links, and private discussions.
 
@@ -83,6 +84,6 @@ Leave out anything a reader outside Pairwise cannot check or should not see: acc
 
 Do not report security issues in a public issue or pull request. See [SECURITY.md](SECURITY.md).
 
-## License
+## Terms
 
-By contributing, you agree that your contribution is licensed under the [MIT License](LICENSE).
+By contributing, you agree that your contribution is shared under the same MIT terms as the rest of this repo.
