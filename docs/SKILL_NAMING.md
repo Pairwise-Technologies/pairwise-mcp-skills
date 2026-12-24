@@ -15,7 +15,7 @@ This keeps all Pairwise skills together in a sorted skill list, and keeps each g
 | Group | For | Example |
 |---|---|---|
 | (none) | Basics every user needs | pairwise-mcp, pairwise-daily-briefing |
-| recruiting | Pipeline status and candidate records for a service request or job | pairwise-recruiting-pipeline-review |
+| recruiting | Candidate search, pipeline status and candidate records for a service request or job | pairwise-recruiting-pipeline-review |
 | interviewing | Evaluations: scheduling, feedback and review | pairwise-interviewing-feedback-status |
 | delivery | Running service requests or jobs across a team or for a client | pairwise-delivery-client-roles-summary |
 | domain | Field knowledge that other skills load, no task of its own | pairwise-domain-engineering-hardware |
