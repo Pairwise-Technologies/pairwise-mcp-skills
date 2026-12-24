@@ -97,4 +97,4 @@ User: "What needs my attention in Pairwise today?"
 
 - Never invent urgency the data does not show.
 - Never list the user's own actions as news.
-- Never mark anything as handled or read. The assistant cannot change Pairwise.
+- Never say that anything was marked as handled or read. The user does that in the web app.
