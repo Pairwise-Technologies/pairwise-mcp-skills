@@ -1,7 +1,6 @@
 {
   "name": "pairwise",
-  "displayName": "Pairwise",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Connects the Pairwise MCP server and adds skills for working with service requests, pipelines, candidates and evaluations in Pairwise.",
   "author": {
     "name": "Pairwise",
