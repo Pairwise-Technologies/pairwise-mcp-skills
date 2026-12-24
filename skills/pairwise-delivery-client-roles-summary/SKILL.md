@@ -5,7 +5,7 @@ description: >-
   clients: for each client, every role's priority, location, recent activity
   and candidates in evaluation, with quiet roles flagged and an optional nudge
   message for the recruiting team. Use when a delivery, account or recruiting
-  manager asks "how are we doing on <client>'s roles?", "which roles need
+  manager asks "how are we doing on Northwind's roles?", "which roles need
   attention?", "which roles have gone quiet?", or wants a client roles report.
   Follows the pairwise-mcp skill.
 ---
@@ -53,18 +53,14 @@ Each is one short lookup per service request. Never open every candidate to find
 
 ## Output
 
-```
-## <Client>: open service requests, as of <date>
+For each client, in this order:
 
-<n> open · <n> need attention · <n> on hold (not shown)
+1. **Heading:** the client's name, "open service requests", and the date of the report.
+2. **Counts line:** how many are open, how many need attention, and how many are on hold (not shown).
+3. **Table** with the columns Service request (linked), Priority, Location, Last profile shared, Shared (last 14 days) and In evaluation.
+4. **Needs attention:** one bullet per quiet role, with the linked service request, its priority and location, and the reason, such as "no profile shared in the last 14 days".
 
-| Service request | Priority | Location | Last profile shared | Shared (last 14 days) | In evaluation |
-|---|---|---|---|---|---|
-| <link> | High | <location> | <date> | **0** | <n> |
-
-**Needs attention**
-- <link> (<priority>, <location>): no profile shared in the last 14 days.
-```
+Rules for the report:
 
 - One section per client. Order clients by their number of quiet roles, most first.
 - Link each service request to its pipeline. Show several locations as "Seattle, WA +2".
@@ -72,16 +68,14 @@ Each is one short lookup per service request. Never open every candidate to find
 - Write "None shared yet" when no profile has been shared. Never invent a date.
 - For service requests with no client, replace the two shared columns with "New in review or evaluation (last 14 days)", and say once that it measures recruiting activity, not what a client has seen.
 
-**Nudge message**, as plain text in a code block so the user can copy it. The user picks the roles and edits the wording:
+**Nudge message**, as plain text the user can copy. The user picks the roles and edits the wording. For each role, give the title, priority and location, with the full pipeline link on the next line:
 
-```
-Hi team, please give more attention to the roles below. No new profiles have been shared on them in the last two weeks.
-
-• <Title> (<priority> priority, <location>)
-  <pipeline link>
-
-Please share new profiles as soon as you have them. Thank you!
-```
+> Hi team, please give more attention to the roles below. No new profiles have been shared on them in the last two weeks.
+>
+> • Data Engineer (High priority, Seattle, WA)
+> (pipeline link)
+>
+> Please share new profiles as soon as you have them. Thank you!
 
 ## Worked synthetic example
 

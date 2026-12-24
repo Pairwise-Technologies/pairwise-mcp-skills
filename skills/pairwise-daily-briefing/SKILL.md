@@ -41,18 +41,13 @@ Follow the **pairwise-mcp** skill for wording (service request or job, evaluatio
 
 ## Output
 
-```
-**Needs attention**
-- <item, with links>
+Three sections, in this order:
 
-**Feedback and offers** (<time window>)
-- <who> on <candidate link> for <service request link>: <one-line gist>
+1. **Needs attention:** one bullet per item, with links.
+2. **Feedback and offers**, with the time window in brackets: one bullet per item, giving who it came from, the linked candidate, the linked service request and a one-line gist.
+3. **Open service requests:** a table with the columns Service request, Priority, Sourced, Review and In evaluation. Below it, one line that says how many more are open, and the draft and on-hold counts.
 
-**Open service requests**
-| Service request | Priority | Sourced | Review | In evaluation |
-
-<one line: how many more are open, and draft and on-hold counts>
-```
+Rules for the sections:
 
 - In the table, show pinned service requests and those with candidates in evaluation. Show at most 10 rows, and count the rest in the line below.
 - Each service request's row gives a count for every stage, including zeros. Add shortlisted, contacted and interested together for the Review column.
