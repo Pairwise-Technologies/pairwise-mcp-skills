@@ -16,7 +16,7 @@ description: >-
 
 This skill searches and keeps records in the user's own Pairwise workspace. It does not assess the people it finds. The hiring team reviews them and makes every decision.
 
-**When not to use:** Reviewing candidates already in a pipeline (use pairwise-recruiting-pipeline-review).
+**When not to use:** Reviewing candidates already in a pipeline (use pairwise-recruiting-pipeline-review), or adding people the user already has (see Importing candidates in the pairwise-mcp skill, which costs no credits).
 
 Follow the **pairwise-mcp** skill for wording, links and client visibility. The examples here use services wording.
 

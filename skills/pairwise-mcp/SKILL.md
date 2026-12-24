@@ -5,15 +5,16 @@ description: >-
   requests (jobs), pipelines, candidates, applications and evaluations
   (interviews). Covers Pairwise vocabulary and when to use services or
   internal hiring wording, the order to look things up in, how to link every
-  service request, candidate and evaluation back to its Pairwise page, and
-  what to do when the connection fails. Use for any task that mentions
-  Pairwise, a service request or job, a pipeline, or an evaluation or
-  interview, and before the other pairwise-* skills.
+  service request, candidate and evaluation back to its Pairwise page, how to
+  import candidates the user already has, and what to do when the connection
+  fails. Use for any task that mentions Pairwise, a service request or job, a
+  pipeline, or an evaluation or interview, and before the other pairwise-*
+  skills.
 ---
 
 # pairwise-mcp
 
-**When to use:** The user asks about anything in Pairwise: their service requests or jobs, a pipeline, a candidate, an evaluation or interview, feedback or notifications.
+**When to use:** The user asks about anything in Pairwise: their service requests or jobs, a pipeline, a candidate, an evaluation or interview, feedback or notifications. Also when they want to add candidates they already have to Pairwise.
 
 This skill reports recorded facts and human-recorded notes from the user's Pairwise workspace. The hiring team makes every decision.
 
@@ -21,7 +22,7 @@ This skill reports recorded facts and human-recorded notes from the user's Pairw
 
 1. **Know who you are working for.** If it is unclear which account or company is signed in, check the signed-in user first.
 2. **Use only what Pairwise returns.** Never guess a candidate, rating, status, date or ID. If a lookup returns nothing or is denied, say so plainly.
-3. **Send changes to the web app.** If the user asks for something you have no Pairwise action for (create, edit, move a candidate, schedule, message), tell them to do it in the Pairwise web app. Never claim a change was made.
+3. **Know what you can change.** You can add candidates in two ways: import people the user already has (see [Importing candidates](#importing-candidates)), or search for new ones with the pairwise-recruiting-candidate-sourcing skill. For anything you have no Pairwise action for (create or edit a service request, move a candidate, schedule, message), send the user to the Pairwise web app. Never claim a change that Pairwise did not confirm.
 4. **The hiring team decides.** Report what Pairwise holds and who recorded it. See [Guardrails](#guardrails).
 5. **Keep candidate data where it is.** Do not copy candidate data into other tools, files or services unless the user asks for that.
 6. **Link everything.** See [Links](#links).
@@ -90,6 +91,23 @@ When the user asks how a service request is going, give the numbers a recruiter 
 
 Leave out any number that is zero. Do not list stage names for their own sake.
 
+## Importing candidates
+
+Use this when the user already has the people: a list, a spreadsheet, resumes or profiles they share with you. To find people they do not have yet, use the pairwise-recruiting-candidate-sourcing skill. That search costs credits. An import does not.
+
+1. **Settle where they go.** Either one service request, where they join the Sourcing stage, or the company's candidates with no service request. If the user did not say, ask.
+2. **Read the details from what the user gave you.** Each person needs a first name, a last name, and an email, phone number or LinkedIn address. Include the work history, education and skills that are there. Leave out anything that is missing. Never guess a detail or look one up elsewhere. List anyone who lacks a name or contact detail, and ask for it.
+3. **Confirm before you import.** Show the names, how many there are, and where they will go. Start only after the user says yes. Include everyone the user listed. Do not choose among them.
+4. **Import, then report each outcome Pairwise returns:**
+    - New in Pairwise.
+    - Already in Pairwise. Their profile was not changed. If you named a service request, they were added to it, unless Pairwise says they were already on it.
+    - Not imported, with the reason Pairwise gives.
+5. **Link each person** to their application when Pairwise returns a link.
+
+Send a long list in batches. If Pairwise says to wait before importing more, tell the user who is left and when to try again. If the user asks later what happened to an import or a search from this conversation, check its status in Pairwise. Do not import the same list again to find out.
+
+An import only adds candidates. It does not update an existing profile, contact anyone or move anyone to another stage.
+
 ## Links
 
 When you name a service request, candidate or evaluation, make the name a link to its Pairwise page. Use the link that Pairwise returns with the item. If an item comes without one, build it from the link of its service request, using only IDs that Pairwise returned in this conversation. If you have neither, give the name without a link. Do not show raw IDs unless the user asks.
@@ -152,6 +170,7 @@ The user says "job" and "we", so answer in internal hiring wording:
 - **No Pairwise data, or asked to sign in again:** the user needs to sign in again. Sessions expire.
 - **"Your account is not eligible for MCP.":** Pairwise MCP is for Pairwise customers with a registered company account. Suggest the user contact Pairwise support.
 - **Permission denied on one item:** the user cannot see it in the web app either. Suggest they ask their company's Pairwise admin.
+- **Permission denied when adding candidates:** the user may need to reconnect Pairwise and approve write access, or their role does not allow it. Give the reason Pairwise returns.
 - **Any other error:** retry once. If it fails again, suggest the user contact Pairwise support with what they asked and the error text.
 
 ## Guardrails

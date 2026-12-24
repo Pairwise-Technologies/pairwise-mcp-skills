@@ -28,7 +28,7 @@ Target length: roughly 40-100 lines.
 - No fenced or monospace text. Describe a format in words, and show it in the worked example as a quote.
 - Synthetic examples only. No real people, companies, IDs or links that contain real IDs.
 - Use only what Pairwise returns. Never guess a candidate, rating, status or ID.
-- To change something, the user goes to the Pairwise web app. The one exception is a candidate search, which adds candidates to a service request. A skill never claims a change that Pairwise did not confirm.
+- To change something, the user goes to the Pairwise web app. The exceptions are a candidate search and a candidate import, which only add candidates. Each needs the user's explicit yes first. A skill never claims a change that Pairwise did not confirm.
 - A step that spends credits needs the user's explicit yes first, with the most it can cost.
 - No em-dashes.
 - No example prompt or output may ask for or show a candidate score, ranking, shortlist, screening result, "fit" judgment, "best" or "strongest" pick, or hire or reject recommendation.
