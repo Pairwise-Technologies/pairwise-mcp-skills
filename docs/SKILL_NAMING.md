@@ -28,7 +28,7 @@ All skills stay in one flat `skills/` folder. Groups live in the name, not in fo
 
 ## Format
 
-These come from the [Agent Skills specification](https://agentskills.io/specification) and break loading if ignored:
+These come from the [skills specification](https://agentskills.io/specification) and break loading if ignored:
 
 - Lowercase letters, digits and single hyphens only.
 - At most 64 characters.

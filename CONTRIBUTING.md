@@ -4,20 +4,19 @@ Thanks for helping. Anyone can open an issue or a pull request. Pairwise maintai
 
 ## Good contributions
 
-- Fixes to the connection steps, for example when an assistant changes its settings screens.
-- Steps for an assistant that is not listed yet, after you have connected it yourself.
+- Fixes to the README or the docs.
 - Improvements to a skill, or a new skill, checked against [docs/QUALITY_BAR.md](docs/QUALITY_BAR.md).
 
 ## How to contribute
 
 1. Open an issue first for anything larger than a small fix, so we can agree on the approach.
 2. Keep each pull request small: one fix, or one skill.
-3. Follow the [repo rules](#repo-rules) below. They apply to people and AI agents alike.
+3. Follow the [repo rules](#repo-rules) below. They apply to people and AI assistants alike.
 4. Use synthetic examples only. Never include real candidate, company or account data.
 
 ## Repo rules
 
-This repo is public. It tells Pairwise customers how to connect an AI assistant to the hosted Pairwise MCP server, and it holds Agent Skills for using that server. It does not contain or run the server.
+This repo is public. It tells Pairwise customers how to connect an AI assistant to the hosted Pairwise MCP server, and it holds skills for using that server. It does not contain or run the server.
 
 ### Layout
 
@@ -34,7 +33,7 @@ description: "<what it does and when to use it>"
 ---
 ```
 
-Do not create `.cursor/skills` or `.claude/skills` duplicates.
+Keep one copy of each skill, in `skills/`.
 
 ### Naming
 
@@ -46,8 +45,9 @@ User-facing content only: how to connect, what users can ask, and skills that he
 
 Never add:
 
-- How the server works inside: authentication, authorization, tokens, scopes, permission rules, rate limits, hosting or infrastructure.
+- How the server works inside: sign-in, permission rules, limits, hosting or infrastructure.
 - Known bugs, weaknesses or security issues. Report those privately (see [Security](#security)).
+- Connection steps for each assistant. They live on [pairwise.ai/mcp](https://pairwise.ai/mcp), so the README only links there.
 - Steps for running the server locally, or links to internal docs, tickets or channels.
 - Tool names, tool counts or tool parameters. Skills describe each step by what it does ("get the pipeline summary"), so they keep working when tools change.
 - Anything that scores, ranks, shortlists or screens candidates, judges "fit", picks the "best" or "strongest" candidates, or recommends hiring or rejecting. This includes example prompts. Skills report recorded facts and human-recorded notes and ratings, with who recorded them. Never total or average ratings. Ordering by date, stage or days in stage is fine. The hiring team makes every decision.
@@ -65,7 +65,7 @@ Never add:
 - One skill per PR. Check it against `docs/QUALITY_BAR.md` before you open the PR.
 - Every `SKILL.md` carries the guardrail section (see `docs/QUALITY_BAR.md`).
 - Add each new skill to the **Skills** section of `README.md`.
-- Pairwise maintainers review every PR (`.github/CODEOWNERS`).
+- Pairwise maintainers review every PR.
 - PR descriptions and commit messages are public. Follow [Pull request descriptions](#pull-request-descriptions).
 
 ## Pull request descriptions
@@ -75,7 +75,7 @@ Everything in this repo is public, including pull request descriptions and commi
 - **Summary:** what the change does, in 1-2 sentences.
 - **What changed:** the files or sections changed.
 - **Why:** the reasons for the main choices, in product terms.
-- **How to check:** steps any reader can repeat, for example `claude plugin validate .` or following a setup section.
+- **How to check:** steps any reader can repeat, for example running the plugin validator or asking one of the README's example questions.
 
 Leave out anything a reader outside Pairwise cannot check or should not see: account details, real counts or names from Pairwise data, internal links, and private discussions.
 

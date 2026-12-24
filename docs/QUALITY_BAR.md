@@ -30,7 +30,7 @@ Target length: roughly 40-100 lines.
 - No em-dashes.
 - No example prompt or output may ask for or show a candidate score, ranking, shortlist, screening result, "fit" judgment, "best" or "strongest" pick, or hire or reject recommendation.
 - Show each rating as given, with who recorded it. Never total, average or summarize ratings into a verdict.
-- Order candidate lists by stage, date or days in stage, and state the ordering.
+- Order candidate lists by stage or date, and state the ordering.
 
 ## Guardrail text
 
@@ -50,4 +50,4 @@ Do not merge a skill unless:
 
 1. It passes the checklist above.
 2. Someone has run it against the live Pairwise MCP server with a real account and checked the answer.
-3. A Pairwise maintainer has reviewed it. A self-check by an agent does not count as review.
+3. A Pairwise maintainer has reviewed it. A self-check by an AI assistant does not count as review.
