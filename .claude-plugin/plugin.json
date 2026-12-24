@@ -1,6 +1,7 @@
 {
   "name": "pairwise",
-  "version": "0.2.4",
+  "displayName": "Pairwise",
+  "version": "0.2.5",
   "description": "Connects the Pairwise MCP server and adds skills for working with service requests, pipelines, candidates and evaluations in Pairwise.",
   "author": {
     "name": "Pairwise",
@@ -10,7 +11,7 @@
   "repository": "https://github.com/Pairwise-Technologies/pairwise-mcp-skills",
   "privacyPolicyUrl": "https://pairwise.ai/privacy",
   "termsOfServiceUrl": "https://pairwise.ai/tos",
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./icon.png",
   "license": "MIT",
   "keywords": [
     "pairwise",

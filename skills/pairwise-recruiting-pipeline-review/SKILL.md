@@ -4,7 +4,7 @@ description: >-
   Review the pipeline of one Pairwise service request or job: how many
   candidates are sourced, contacted, interested and in evaluation, where
   evaluations or interviews stand, and what is waiting on someone. Use when
-  the user asks "how is the <role> request (or job) going?", "who is in
+  the user asks "how is the Data Engineer request (or job) going?", "who is in
   evaluation?", "who is interviewing?", "what is stuck?", or pastes a
   Pairwise pipeline link. Follows the pairwise-mcp skill for words and links.
 ---
@@ -21,7 +21,7 @@ Follow the **pairwise-mcp** skill for wording (service request or job, evaluatio
 
 ## Inputs
 
-- The service request: its title, or a Pairwise link. A pipeline link holds the service request ID. A `?candidate=` link also holds an application ID.
+- The service request: its title, or a Pairwise link. A pipeline link holds the service request ID. A link with "?candidate=" in it also holds an application ID.
 - Optional: the stage to focus on, a question ("who is stuck?"), or how many candidates to cover.
 
 ## Procedure
@@ -37,20 +37,15 @@ Follow the **pairwise-mcp** skill for wording (service request or job, evaluatio
 
 ## Output
 
-```
-**<service request link>**: <status>, <priority> priority
-<n> sourced · <n> shortlisted · <n> contacted · <n> interested · <n> in evaluation · <offers, hired, on hold, declined, rejected, removed>
+In this order:
 
-**<Focus, for example "In evaluation">**
-Ordered by <date added to the pipeline, newest first | stage, furthest along first>.
-| Candidate | Stage | Added | Latest evaluation | Note |
+1. **First line:** the linked service request, its status and its priority.
+2. **Counts line:** sourced, shortlisted, contacted, interested, in evaluation, then offers, hired, on hold, declined, rejected and removed.
+3. **The focus**, for example "In evaluation": a line that states the ordering (date added to the pipeline, newest first, or stage, furthest along first), then a table with the columns Candidate, Stage, Added, Latest evaluation and Note.
+4. **Waiting on someone:** one bullet per linked evaluation, with the candidate, the evaluator whose feedback is awaited, and since when.
+5. **Open items** (in Pairwise): one bullet per scheduling or follow-up item.
 
-**Waiting on someone**
-- <evaluation link>: <candidate> awaiting feedback from <evaluator> since <date>
-
-**Open items** (in Pairwise)
-- <scheduling or follow-up item>
-```
+Rules for the review:
 
 - Link each candidate to their application, and each evaluation to its page, as the pairwise-mcp skill says.
 - Leave out any count that is zero.

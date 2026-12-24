@@ -20,24 +20,16 @@ This repo is public. It tells Pairwise customers how to connect an AI assistant 
 
 ### Layout
 
-```
-skills/<skill-name>/SKILL.md
-```
+One folder per skill inside the skills folder, and one SKILL.md per folder. Each SKILL.md starts with YAML frontmatter, between two lines of three hyphens, with two fields:
 
-One folder per skill, one `SKILL.md` per folder. Each `SKILL.md` starts with YAML frontmatter:
+- **name:** the skill's name. It must match the folder name.
+- **description:** what the skill does and when to use it, in quotes.
 
-```yaml
----
-name: <skill-name>        # must match the folder name
-description: "<what it does and when to use it>"
----
-```
-
-Keep one copy of each skill, in `skills/`.
+Keep one copy of each skill, in skills/.
 
 ### Naming
 
-Every skill name starts with `pairwise-`, then a group (`recruiting`, `interviewing`, `delivery`, `domain`) unless the skill is a basic every user needs. See `docs/SKILL_NAMING.md`.
+Every skill name starts with pairwise-, then a group (recruiting, interviewing, delivery, domain) unless the skill is a basic every user needs. See docs/SKILL_NAMING.md.
 
 ### What may go in this repo
 
@@ -48,6 +40,7 @@ Never add:
 - How the server works inside: sign-in, permission rules, limits, hosting or infrastructure.
 - Known bugs, weaknesses or security issues. Report those privately (see [Security](#security)).
 - Connection steps for each assistant. They live on the MCP page of the Pairwise website, and the front page of this repo links there.
+- Fenced or monospace text. Describe the format in words, or show an example as a quote.
 - Web addresses in skills, docs or other text. The front page holds the few we need. Skills use the links that Pairwise returns.
 - Steps for running the server locally, or links to internal docs, tickets or channels.
 - Tool names, tool counts or tool parameters. Skills describe each step by what it does ("get the pipeline summary"), so they keep working when tools change.
@@ -57,14 +50,14 @@ Never add:
 ### Style
 
 - Plain, short sentences. Second person ("you") on the front page.
-- Product words: Pairwise customers use two sets of words for the same things. Staffing and professional services firms say **service request** and **evaluation**. Companies hiring for themselves say **job** and **interview**. Both are correct. Write services wording by default, and make skills follow the user's wording (see the vocabulary in `skills/pairwise-mcp/SKILL.md`).
+- Product words: Pairwise customers use two sets of words for the same things. Staffing and professional services firms say **service request** and **evaluation**. Companies hiring for themselves say **job** and **interview**. Both are correct. Write services wording by default, and make skills follow the user's wording (see the vocabulary in skills/pairwise-mcp/SKILL.md).
 - Other product words: **pipeline**, **stage**.
 - No em-dashes. Use commas, periods, colons or hyphens.
 
 ### Changes
 
-- One skill per PR. Check it against `docs/QUALITY_BAR.md` before you open the PR.
-- Every `SKILL.md` carries the guardrail section (see `docs/QUALITY_BAR.md`).
+- One skill per PR. Check it against docs/QUALITY_BAR.md before you open the PR.
+- Every SKILL.md carries the guardrail section (see docs/QUALITY_BAR.md).
 - Add each new skill to the **Skills** section of the front page.
 - Pairwise maintainers review every PR.
 - PR descriptions and commit messages are public. Follow [Pull request descriptions](#pull-request-descriptions).

@@ -97,16 +97,16 @@ When you name a service request, candidate or evaluation, make the name a link t
 | Page | Link |
 |---|---|
 | Service request pipeline | The link returned with the service request. It ends with the service request ID. |
-| A candidate's application on a service request | The link returned with the candidate in the pipeline list. If you do not have it, take the service request's link and add `?candidate=` and the application ID. |
-| An evaluation | The service request's link, with the service request ID at the end replaced by `interview/` and the evaluation ID. |
-| A candidate's profile | Any returned Pairwise link, with everything after `/portal/` replaced by `hiring/` and the candidate ID. |
+| A candidate's application on a service request | The link returned with the candidate in the pipeline list. If you do not have it, take the service request's link and add "?candidate=" and the application ID. |
+| An evaluation | The service request's link, with the service request ID at the end replaced by "interview/" and the evaluation ID. |
+| A candidate's profile | Any returned Pairwise link, with everything after "/portal/" replaced by "hiring/" and the candidate ID. |
 
 Which candidate link to use:
 
 - Talking about a candidate **on one service request** (pipeline, stage, evaluation): link the application.
 - Talking about a candidate **in general**: link the profile.
 
-The application link needs the **application ID**, even though the link says `candidate=`. A candidate ID in that slot opens the pipeline without the candidate.
+The application link needs the **application ID**, even though the link says "candidate=". A candidate ID in that slot opens the pipeline without the candidate.
 
 ## Client visibility
 

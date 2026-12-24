@@ -8,7 +8,7 @@ Skills **report** what is recorded in the user's Pairwise workspace: facts, and 
 
 | Section | Required content |
 |---|---|
-| Frontmatter | `name` (matches the folder, follows `docs/SKILL_NAMING.md`) and `description` |
+| Frontmatter | name (matches the folder, follows docs/SKILL_NAMING.md) and description |
 | Title + when to use | 1-2 lines: the skill name and the situation that triggers it |
 | Inputs | What the user gives, or what the assistant must find first |
 | Procedure | Numbered, concrete steps, each described by what it does, not by tool name |
@@ -25,6 +25,7 @@ Target length: roughly 40-100 lines.
 - User-facing only. Follow "What may go in this repo" in [CONTRIBUTING.md](../CONTRIBUTING.md#what-may-go-in-this-repo).
 - No tool names, tool counts or parameters.
 - No web addresses. Use the link that Pairwise returns, as the pairwise-mcp skill says.
+- No fenced or monospace text. Describe a format in words, and show it in the worked example as a quote.
 - Synthetic examples only. No real people, companies, IDs or links that contain real IDs.
 - Use only what Pairwise returns. Never guess a candidate, rating, status or ID.
 - To change something, the user goes to the Pairwise web app. A skill never claims a change was made.
@@ -35,15 +36,13 @@ Target length: roughly 40-100 lines.
 
 ## Guardrail text
 
-Every `SKILL.md` includes this section:
+Every SKILL.md includes this section:
 
-```
-## Guardrails
-
-- Report recorded facts and human ratings with attribution. Show each rating as given, with who recorded it. Never total or average ratings, or turn them into a verdict. Ordering by date, stage or days in stage is not ranking.
-- Never score, rank, shortlist, screen, judge a candidate's "fit", or recommend hiring or rejecting anyone. If asked, say the hiring team decides, and offer the recorded facts instead.
-- All hiring decisions belong to the hiring team.
-```
+> **Guardrails** (as a level 2 heading)
+>
+> - Report recorded facts and human ratings with attribution. Show each rating as given, with who recorded it. Never total or average ratings, or turn them into a verdict. Ordering by date, stage or days in stage is not ranking.
+> - Never score, rank, shortlist, screen, judge a candidate's "fit", or recommend hiring or rejecting anyone. If asked, say the hiring team decides, and offer the recorded facts instead.
+> - All hiring decisions belong to the hiring team.
 
 ## Landing bar
 
