@@ -52,7 +52,7 @@ Ordered by <date added to the pipeline, newest first | stage, furthest along fir
 - <scheduling or follow-up item>
 ```
 
-- Link each candidate to their application, and each evaluation to its page.
+- Link each candidate to their application, and each evaluation to its page, as the pairwise-mcp skill says.
 - Leave out any count that is zero.
 - Always state the ordering above the table. Order by stage or date only.
 - "Added" is the date the candidate was added to the pipeline, from their full detail. Pairwise does not return the date they entered their current stage, so never state days in stage. Leave the column out if you did not open full detail.
@@ -63,9 +63,11 @@ Ordered by <date added to the pipeline, newest first | stage, furthest along fir
 
 ## Worked synthetic example
 
+The names of service requests, candidates and evaluations are links in a real answer. This example shows them as plain text.
+
 User: "How is the Data Engineer request going?"
 
-> **[Data Engineer](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000a)**: open, High priority
+> **Data Engineer**: open, High priority
 > 1,204 sourced · 30 shortlisted · 21 contacted · 12 interested · 4 in evaluation · 41 rejected
 >
 > **In evaluation**
@@ -74,13 +76,13 @@ User: "How is the Data Engineer request going?"
 >
 > | Candidate | Stage | Added | Latest evaluation | Note |
 > |---|---|---|---|---|
-> | [Riley Chen](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000a?candidate=00000000-0000-0000-0000-00000000000c) | Evaluating | Oct 6 | Intro call, awaiting feedback | No notes |
-> | [Jordan Lee](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000a?candidate=00000000-0000-0000-0000-00000000000b) | Evaluations completed | Sep 29 | Technical, complete, rating "Yes" recorded by Priya Shah | Taylor Brooks (internal): "Streaming design covered in depth." |
+> | Riley Chen | Evaluating | Oct 6 | Intro call, awaiting feedback | No notes |
+> | Jordan Lee | Evaluations completed | Sep 29 | Technical, complete, rating "Yes" recorded by Priya Shah | Taylor Brooks (internal): "Streaming design covered in depth." |
 >
 > 2 more candidates are in evaluation. Want them listed too?
 >
 > **Waiting on someone**
-> - [Intro call for Riley Chen](https://app.pairwise.ai/portal/jobs/pipeline/interview/00000000-0000-0000-0000-00000000000e) has waited for feedback from the evaluator since Oct 13.
+> - Intro call for Riley Chen has waited for feedback from the evaluator since Oct 13.
 >
 > **Open items** (in Pairwise)
 > - Jordan Lee's Technical evaluation is complete and available for the team to review.

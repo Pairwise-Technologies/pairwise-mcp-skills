@@ -57,29 +57,31 @@ Follow the **pairwise-mcp** skill for wording (service request or job, evaluatio
 - In the table, show pinned service requests and those with candidates in evaluation. Show at most 10 rows, and count the rest in the line below.
 - Each service request's row gives a count for every stage, including zeros. Add shortlisted, contacted and interested together for the Review column.
 
-- Link each service request to its pipeline, and each candidate to their application. Notifications about a candidate carry both IDs.
+- Link each service request to its pipeline, and each candidate to their application. Notifications carry the IDs but no links. Take the service request's link from the search in step 1, or open its record if it was not in the results, then build the candidate's link as the pairwise-mcp skill says.
 - Quote feedback in one short line, as given, with who gave it. Never total or average ratings, and never turn a rating into a number the user did not see.
 - Client feedback may show a reviewer with no real name. Call them "the client".
 - Mark team and leadership feedback **(internal)**, as the pairwise-mcp skill says. If the user wants the briefing for a client, leave it out.
 
 ## Worked synthetic example
 
+The names of service requests, candidates and evaluations are links in a real answer. This example shows them as plain text.
+
 User: "What needs my attention in Pairwise today?"
 
 > **Needs attention**
-> - An offer was made to [Jordan Lee](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000a?candidate=00000000-0000-0000-0000-00000000000b) on [Data Engineer](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000a).
-> - The client left feedback on [Sam Ortiz](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000c?candidate=00000000-0000-0000-0000-00000000000d) for [Account Executive](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000c).
+> - An offer was made to Jordan Lee on Data Engineer.
+> - The client left feedback on Sam Ortiz for Account Executive.
 >
 > **Feedback and offers** (last 24 hours)
-> - The client on [Sam Ortiz](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000c?candidate=00000000-0000-0000-0000-00000000000d) for [Account Executive](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000c): "Strong discovery calls. Wants more depth on pricing."
-> - The team (internal) on [Jordan Lee](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000a?candidate=00000000-0000-0000-0000-00000000000b) for [Data Engineer](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000a): "Clear on streaming design. Check salary range."
+> - The client on Sam Ortiz for Account Executive: "Strong discovery calls. Wants more depth on pricing."
+> - The team (internal) on Jordan Lee for Data Engineer: "Clear on streaming design. Check salary range."
 >
 > **Open service requests**
 >
 > | Service request | Priority | Sourced | Review | In evaluation |
 > |---|---|---|---|---|
-> | [Data Engineer](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000a) | High | 1,204 | 63 | 4 |
-> | [Account Executive](https://app.pairwise.ai/portal/jobs/pipeline/00000000-0000-0000-0000-00000000000c) | Mid | 410 | 18 | 2 |
+> | Data Engineer | High | 1,204 | 63 | 4 |
+> | Account Executive | Mid | 410 | 18 | 2 |
 >
 > 3 more service requests are open. 2 are in draft and 1 is on hold.
 
