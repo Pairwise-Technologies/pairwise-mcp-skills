@@ -68,6 +68,18 @@ Your assistant can read the hiring data you can see in Pairwise, including candi
 
 To disconnect, remove the Pairwise connector from your assistant.
 
+### People in candidate results
+
+**Where the data comes from.** Candidates in Pairwise come from:
+
+- Your company: people you import, resumes you upload, and your connected applicant tracking system.
+- People who sign up or apply through Pairwise.
+- Outside data providers. A candidate search gets its results from a people search provider. The provider collects them from publicly available professional profiles and from licensed data providers, including providers of contact details. Results include professional details, such as work history, education and skills, and an email address where one is available.
+
+**Why Pairwise may hold it.** For candidate records in a customer's hiring process, the customer decides how the data is used, and Pairwise processes it for that customer under contract. For profiles from outside data providers, Pairwise relies on legitimate interests, under Article 6(1)(f) of the GDPR and the UK GDPR: helping hiring teams find people for relevant jobs.
+
+**How to be removed.** If you are listed in Pairwise and do not want to be, email [support@pairwise.ai](mailto:support@pairwise.ai) with your name and the email address or profile link that is listed. You do not need a Pairwise account. Pairwise will delete your profile.
+
 ## Troubleshooting
 
 - **The assistant says Pairwise is not connected, or asks you to sign in again.** Sign in again from your assistant. Sessions expire after a while.
