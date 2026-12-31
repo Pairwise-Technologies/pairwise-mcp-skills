@@ -36,11 +36,9 @@ Your assistant can also add candidates you already have, such as a list or resum
 
 ## Connect
 
-Server URL: [https://mcp.pairwise.ai/mcp](https://mcp.pairwise.ai/mcp)
+Every assistant connects the same way: add the Pairwise server URL as a custom connector, then sign in with your Pairwise account when asked and approve access.
 
-Every assistant connects the same way: add the server URL as a custom connector, then sign in with your Pairwise account when asked and approve access.
-
-For step-by-step instructions for Claude, Claude Code, ChatGPT, Codex, Cursor, Grok and other assistants, see [pairwise.ai/mcp](https://pairwise.ai/mcp).
+For the server URL and step-by-step instructions for Claude, Claude Code, ChatGPT, Codex, Cursor, Grok and other assistants, see [pairwise.ai/mcp](https://pairwise.ai/mcp).
 
 If your assistant does not offer custom connectors, your plan or your workspace admin may need to allow them.
 
@@ -78,7 +76,7 @@ To disconnect, remove the Pairwise connector from your assistant.
 
 **Why Pairwise may hold it.** For candidate records in a customer's hiring process, the customer decides how the data is used, and Pairwise processes it for that customer under contract. For profiles from outside data providers, Pairwise relies on legitimate interests, under Article 6(1)(f) of the GDPR and the UK GDPR: helping hiring teams find people for relevant jobs.
 
-**How to be removed.** If you are listed in Pairwise and do not want to be, email [support@pairwise.ai](mailto:support@pairwise.ai) with your name and the email address or profile link that is listed. You do not need a Pairwise account. Pairwise will delete your profile.
+**How to be removed.** If you are listed in Pairwise and do not want to be, email support@pairwise.ai with your name and the email address or profile link that is listed. You do not need a Pairwise account. Pairwise will delete your profile.
 
 ## Troubleshooting
 
